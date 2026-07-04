@@ -5,7 +5,7 @@ load_dotenv()
 
 env_vars = {
     "DISCORD_TOKEN": os.getenv("DISCORD_TOKEN"),
-    "BOT_NAME": os.getenv("BOT_NAME") or "!DiceBot"  # Default bot name if not set in .env
+    "BOT_NAME": os.getenv("BOT_NAME") or "DiceBot"  # Default bot name if not set in .env
 }
 
 # Mandatory environment variables

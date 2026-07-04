@@ -53,7 +53,7 @@ dice-bot-discord/
    | Variable | Required | Description |
    |---|---|---|
    | `DISCORD_TOKEN` | Yes | Your Discord bot's token |
-   | `BOT_NAME` | No | The name/prefix used to call the bot (defaults to `!DiceBot` if not set) |
+   | `BOT_NAME` | No | The name/prefix used to call the bot (defaults to `DiceBot` if not set) |
 
 5. **Invite the bot** to your Discord server using the OAuth2 URL generator in the Developer Portal (with the `bot` scope and permission to read/send messages).
 
@@ -69,12 +69,12 @@ If everything is configured correctly, you should see a `Logged in as <bot name>
 
 ## Commands
 
-The bot listens for messages that start with its call name, which is `/` followed by the value of `BOT_NAME` (e.g. `/!DiceBot` if you use the default, or `/YourBotName` if you set a custom `BOT_NAME`).
+The bot listens for messages that start with its call name, which is `/` followed by the value of `BOT_NAME` (e.g. `/DiceBot` if you use the default, or `/YourBotName` if you set a custom `BOT_NAME`).
 
 | Command | Description | Example |
 |---|---|---|
-| `<callname> ajuda` | Shows the list of available commands. | `/!DiceBot ajuda` |
-| `<callname> rolar <quantity> d<faces>` | Rolls the specified dice. `<quantity>` is optional and defaults to `1`. `<faces>` must be between 1 and 100. | `/!DiceBot rolar 2d6` (rolls two six-sided dice) <br> `/!DiceBot rolar d20` (rolls one twenty-sided die) |
+| `<callname> ajuda` | Shows the list of available commands. | `/DiceBot ajuda` |
+| `<callname> rolar <quantity> d<faces>` | Rolls the specified dice. `<quantity>` is optional and defaults to `1`. `<faces>` must be between 1 and 100. | `/DiceBot rolar 2d6` (rolls two six-sided dice) <br> `/DiceBot rolar d20` (rolls one twenty-sided die) |
 
 When the bot joins a new server, it automatically posts a welcome message explaining how to call it and how to see the help command.
 
